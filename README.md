@@ -25,7 +25,7 @@ Each component reacts only to events that have already occurred, just like in li
 ---
 
 ## Architecture
-
+```bash
 backtester/
 │
 ├── events.py # Event definitions
@@ -38,6 +38,7 @@ backtester/
 ├── generate_data.py # Synthetic data generator
 ├── main.py # Entry point
 └── data.csv # Generated sample data
+```
 
 
 ---
